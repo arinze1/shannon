@@ -138,9 +138,6 @@ These reports are from Shannon OSS scans of Photoview 2.4.0, one of the applicat
 
 ### Run Shannon
 
-> [!WARNING]
-> Shannon actively executes exploits. Run it only against applications and environments you own or have explicit written authorization to test. Do not run Shannon against production systems.
-
 ```bash
 # Configure credentials with the interactive wizard.
 npx @keygraph/shannon@latest setup
